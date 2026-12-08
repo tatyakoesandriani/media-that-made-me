@@ -200,31 +200,6 @@ header {
     }
 }
 
-/* colors: mix and match */
-.blob-magenta {
-    background-color: #e0218a;
-}
-
-.blob-blue {
-    background-color: #2d3cff;
-}
-
-.blob-red {
-    background-color: #ff4a1c;
-}
-
-.blob-orange {
-    background-color: #df8342;
-}
-
-.blob-lavender {
-    background-color: #a991c7;
-}
-
-.blob-pink {
-    background-color: #e0b8ce;
-}
-
 /* phones */
 @media (max-width: 770px) {
     .blob-cont {
@@ -451,10 +426,6 @@ header {
     color: #B3ADA5;
 }
 
-.media-grid.books img {
-    aspect-ratio: 2 / 3;
-}
-
 .media-grid img {
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -604,8 +575,8 @@ header {
 }
 
 .radio-option input:focus-visible+label {
-    border: 2px solid #ffffff;
-    padding: 2px;
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
 }
 
 .about h2,

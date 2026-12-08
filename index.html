@@ -8,11 +8,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="manifest" href="site.webmanifest">
-  <title>Medias That Shaped Me | Tatya Koesandriani</title>
+  <title>Media That Made Me | Tatya Koesandriani</title>
   <link rel="stylesheet" href="css/html5reset.css">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -36,8 +34,8 @@
   <main id="main">
 
     <!-- Three category cards: Screen, Game, Music -->
-    <section class="hero" aria-label="Hero section">
-      <h1>Media That Made Me</h1>
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">Media That Made Me</h1>
       <p class="subtitle">Screens, games, and music that shape my life.</p>
       <!-- Grainy blob background adapted from "Grainy Gradient, Gaussian Blur" by Juxtopposed: https://codepen.io/Juxtopposed/pen/BaqLEQY -->
       <div class="blob-cont" aria-hidden="true">
@@ -148,6 +146,12 @@
         <p class="form-status" aria-live="polite"></p>
       </form>
     </section>
+
+    <dialog class="thanks-dialog" aria-labelledby="thanks-title">
+      <h2 id="thanks-title">Awesome!</h2>
+      <p>I'll check it out soon and let you know what I think about it (if you are not anon).</p>
+      <button class="thanks-close btn btn-primary" autofocus>Close</button>
+    </dialog>
 
     <!-- White "about" section -->
     <section class="about">

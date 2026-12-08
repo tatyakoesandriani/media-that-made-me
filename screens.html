@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="manifest" href="site.webmanifest">
-    <title>Medias That Shaped Me | Tatya Koesandriani</title>
+    <title>Screens | Media That Made Me</title>
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,8 +36,8 @@
 
 
     <main id="main" data-source="data/films.json">
-        <section class="hero" aria-label="Hero section">
-            <h1>Screens</h1>
+        <section class="hero" aria-labelledby="page-title">
+            <h1 id="page-title">Screens</h1>
             <p class="subtitle">Movies and TV Shows that shape me across my lifetime.</p>
             <div class="blob-cont" aria-hidden="true">
                 <div class="blob blob-1 blob-magenta"></div>
@@ -286,6 +286,12 @@
                         tab)</span></a>
                 <button class="dialog-close btn btn-primary" autofocus>Close</button>
             </div>
+        </dialog>
+
+        <dialog class="thanks-dialog" aria-labelledby="thanks-title">
+            <h2 id="thanks-title">Awesome!</h2>
+            <p>I'll check it out soon and let you know what I think about it (if you are not anon).</p>
+            <button class="thanks-close btn btn-primary" autofocus>Close</button>
         </dialog>
 
     </main>
