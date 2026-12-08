@@ -1,0 +1,92 @@
+{
+    "the-fox-and-the-hound": {
+        "title": "The Fox and the Hound",
+        "stage": "Wonder",
+        "by": "Ted Berman, Richard Rich & Art Stevens",
+        "year": "1981",
+        "watched": "2006",
+        "rating": "9/10",
+        "note": "The first film that taught me friendships can end even when nobody did anything wrong.",
+        "link": "https://letterboxd.com/film/the-fox-and-the-hound/"
+    },
+    "extravaganza": {
+        "title": "Extravaganza",
+        "stage": "Wonder",
+        "by": "Trans TV",
+        "year": "2004",
+        "watched": "2007",
+        "rating": "8/10",
+        "note": "Weekend nights in front of the TV, laughing at sketches I was probably too young to fully get.",
+        "link": ""
+    },
+    "twilight": {
+        "title": "Twilight",
+        "stage": "Wonder",
+        "by": "Catherine Hardwicke",
+        "year": "2008",
+        "watched": "2009",
+        "rating": "7/10",
+        "note": "Peak middle-school obsession. I picked a team and defended it with my whole heart.",
+        "link": "https://letterboxd.com/film/twilight/"
+    },
+    "how-i-met-your-mother": {
+        "title": "How I Met Your Mother",
+        "stage": "Wander",
+        "by": "Carter Bays & Craig Thomas",
+        "year": "2005",
+        "watched": "2015",
+        "rating": "8/10",
+        "note": "Comfort show I rewatched way too many times, waiting for the mother like everyone else.",
+        "link": ""
+    },
+    "the-secret-life-of-walter-mitty": {
+        "title": "The Secret Life of Walter Mitty",
+        "stage": "Wander",
+        "by": "Ben Stiller",
+        "year": "2013",
+        "watched": "2016",
+        "rating": "9/10",
+        "note": "Made me want to stop daydreaming about a bigger life and actually go live it.",
+        "link": "https://letterboxd.com/film/the-secret-life-of-walter-mitty-2013/"
+    },
+    "interstellar": {
+        "title": "Interstellar",
+        "stage": "Wander",
+        "by": "Christopher Nolan",
+        "year": "2014",
+        "watched": "2017",
+        "rating": "10/10",
+        "note": "Cried at a space movie about a father and daughter. Still think about the docking scene.",
+        "link": "https://letterboxd.com/film/interstellar/"
+    },
+    "banana-fish": {
+        "title": "Banana Fish",
+        "stage": "Wonder Again",
+        "by": "Hiroko Utsumi (based on the manga by Akimi Yoshida)",
+        "year": "2018",
+        "watched": "2021",
+        "rating": "10/10",
+        "note": "Wrecked me. The kind of story you carry around for weeks after it ends.",
+        "link": ""
+    },
+    "aftersun": {
+        "title": "Aftersun",
+        "stage": "Wonder Again",
+        "by": "Charlotte Wells",
+        "year": "2022",
+        "watched": "2023",
+        "rating": "10/10",
+        "note": "Quiet, small and devastating. It changed how I think about remembering people.",
+        "link": "https://letterboxd.com/film/aftersun/"
+    },
+    "adults": {
+        "title": "Adults",
+        "stage": "Wonder Again",
+        "by": "Ben Kronengold & Rebecca Shaw",
+        "year": "2025",
+        "watched": "2025",
+        "rating": "8/10",
+        "note": "Twenty-somethings figuring life out in New York, which felt a little too familiar.",
+        "link": ""
+    }
+}

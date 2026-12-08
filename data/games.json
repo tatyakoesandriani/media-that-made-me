@@ -1,0 +1,92 @@
+{
+    "gta-san-andreas": {
+        "title": "GTA: San Andreas",
+        "stage": "Wonder",
+        "by": "Rockstar North",
+        "year": "2004",
+        "watched": "2008",
+        "rating": "8/10",
+        "note": "Mostly ignored the missions and just drove around causing chaos.",
+        "link": ""
+    },
+    "guitar-hero": {
+        "title": "Guitar Hero",
+        "stage": "Wonder",
+        "by": "Harmonix",
+        "year": "2005",
+        "watched": "2009",
+        "rating": "9/10",
+        "note": "Plastic guitar, sore fingers, and the first time I felt like a rock star.",
+        "link": ""
+    },
+    "cooking-mama": {
+        "title": "Cooking Mama",
+        "stage": "Wonder",
+        "by": "Office Create",
+        "year": "2006",
+        "watched": "2008",
+        "rating": "8/10",
+        "note": "Chopping onions with a stylus was somehow the most satisfying thing ever.",
+        "link": ""
+    },
+    "harvest-moon-more-friends-of-mineral-town": {
+        "title": "Harvest Moon: More Friends of Mineral Town",
+        "stage": "Wander",
+        "by": "Marvelous Interactive",
+        "year": "2003",
+        "watched": "2014",
+        "rating": "10/10",
+        "note": "A whole little life on a farm. Taught me that slow and steady can feel good.",
+        "link": ""
+    },
+    "the-sims-3": {
+        "title": "The Sims 3",
+        "stage": "Wander",
+        "by": "The Sims Studio",
+        "year": "2009",
+        "watched": "2015",
+        "rating": "9/10",
+        "note": "Spent more time building houses than actually playing.",
+        "link": ""
+    },
+    "life-is-strange": {
+        "title": "Life is Strange",
+        "stage": "Wander",
+        "by": "Dontnod Entertainment",
+        "year": "2015",
+        "watched": "2017",
+        "rating": "10/10",
+        "note": "The first game where my choices actually hurt.",
+        "link": ""
+    },
+    "stardew-valley": {
+        "title": "Stardew Valley",
+        "stage": "Wonder Again",
+        "by": "ConcernedApe",
+        "year": "2016",
+        "watched": "2020",
+        "rating": "10/10",
+        "note": "Harvest Moon, grown up. My comfort game when everything else is a lot.",
+        "link": ""
+    },
+    "it-takes-two": {
+        "title": "It Takes Two",
+        "stage": "Wonder Again",
+        "by": "Hazelight Studios",
+        "year": "2021",
+        "watched": "2022",
+        "rating": "9/10",
+        "note": "Only fun with someone else, which is kind of the whole point.",
+        "link": ""
+    },
+    "spiritfarer": {
+        "title": "Spiritfarer",
+        "stage": "Wonder Again",
+        "by": "Thunder Lotus Games",
+        "year": "2020",
+        "watched": "2023",
+        "rating": "10/10",
+        "note": "A cozy game about saying goodbye. I was not ready.",
+        "link": ""
+    }
+}

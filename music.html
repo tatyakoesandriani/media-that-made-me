@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <title>Music | Media That Made Me</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+        rel="stylesheet">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="skip" href="#main">Skip to Main Content</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="screens.html">Screens</a></li>
+                <li><a href="play.html">Games</a></li>
+                <li><a href="music.html" aria-current="page">Music</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" data-source="data/songs.json">
+        <section class="hero" aria-labelledby="page-title">
+            <h1 id="page-title">Music</h1>
+            <p class="subtitle">Songs that shaped me throughout my life.</p>
+            <div class="blob-cont" aria-hidden="true">
+                <div class="blob blob-1 blob-red"></div>
+                <div class="blob blob-2 blob-red-dark"></div>
+                <div class="blob blob-3 blob-red-light"></div>
+            </div>
+        </section>
+
+        <!-- ===== Stage 1: Wonder ===== -->
+        <section class="stage" aria-label="Wonder: childhood, 1999 to 2013">
+            <div class="stage-header">
+                <h2>Wonder</h2>
+                <p>Childhood<br>1999–2013</p>
+            </div>
+
+            <div>
+                <ul class="media-grid songs">
+                    <li data-id="hey-jude">
+                        <img src="images/music/hey-jude.webp" alt="">
+                        <!--
+  Music page, Wonder stage: Hey Jude
+  Cover art for "Hey Jude" by The Beatles, © Apple Records
+  Image source: Amazon
+  https://m.media-amazon.com/images/I/51sFXtachpL._UF1000,1000_QL80_.jpg
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Hey Jude</button></h3>
+                            <p><span class="visually-hidden">by </span>The Beatles</p>
+                        </div>
+                    </li>
+                    <li data-id="welcome-to-the-black-parade">
+                        <img src="images/music/welcome-to-the-black-parade.webp" alt="">
+                        <!--
+  Music page, Wonder stage: Welcome to the Black Parade
+  Cover art for "The Black Parade" by My Chemical Romance (2006), © Reprise Records
+  Image source: Spotify
+  https://i.scdn.co/image/ab67616d0000b273663b6ce496144fa5c3670ac0
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Welcome to the Black Parade</button></h3>
+                            <p><span class="visually-hidden">by </span>My Chemical Romance</p>
+                        </div>
+                    </li>
+                    <li data-id="musnah">
+                        <img src="images/music/musnah.webp" alt="">
+                        <!--
+  Music page, Wonder stage: Musnah
+  Cover art for "Andra and the Backbone" by Andra and the Backbone, © Andra and the Backbone
+  Image source: Spotify
+  https://i.scdn.co/image/ab67616d0000b273408d2512a139b997eb41bd42
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Musnah</button></h3>
+                            <p><span class="visually-hidden">by </span>Andra and the Backbone</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== Stage 2: Wander ===== -->
+        <section class="stage" aria-label="Wander: teenage years, 2014 to 2020">
+            <div class="stage-header">
+                <h2>Wander</h2>
+                <p>Teenage years<br>2014–2020</p>
+            </div>
+
+            <div>
+                <ul class="media-grid songs">
+                    <li data-id="replay">
+                        <img src="images/music/replay.webp" alt="">
+                        <!--
+  Music page, Wander stage: Replay
+  Cover art for "Replay" by SHINee (2008), © SM Entertainment
+  Image source: Spotify
+  https://i.scdn.co/image/ab67616d0000b273ff8a783336acbef4b6fab82f
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Replay</button></h3>
+                            <p><span class="visually-hidden">by </span>SHINee</p>
+                        </div>
+                    </li>
+                    <li data-id="settle-down">
+                        <img src="images/music/settle-down.webp" alt="">
+                        <!--
+  Music page, Wander stage: Settle Down
+  Cover art for "Settle Down" by The 1975 (2013), © Dirty Hit / Polydor Records
+  Image source: SoundCloud
+  https://i1.sndcdn.com/artworks-000077278309-yx3o0e-t1080x1080.jpg
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Settle Down</button></h3>
+                            <p><span class="visually-hidden">by </span>The 1975</p>
+                        </div>
+                    </li>
+                    <li data-id="gaze">
+                        <img src="images/music/gaze.webp" alt="">
+                        <!--
+  Music page, Wander stage: Gaze
+  Album cover for "Gaze" by Adhitia Sofyan, © Adhitia Sofyan
+  Image source: Spotify
+  https://i.scdn.co/image/ab67616d0000b273a8bed7b6a2470ab442a72ee8
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Gaze</button></h3>
+                            <p><span class="visually-hidden">by </span>Adhitia Sofyan</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== Stage 3: Wonder Again ===== -->
+        <section class="stage" aria-label="Wonder Again: adulthood, 2020 to now">
+            <div class="stage-header">
+                <h2>Wonder Again</h2>
+                <p>Adulthood<br>2020–now</p>
+            </div>
+
+            <div>
+                <ul class="media-grid songs">
+                    <li data-id="ode-to-the-mets">
+                        <img src="images/music/ode-to-the-mets.webp" alt="">
+                        <!--
+  Music page, Wonder Again stage: Ode to the Mets
+  Cover art for "The New Abnormal" by The Strokes (2020), © Cult Records / RCA Records
+  Image source: Spotify
+  https://i.scdn.co/image/ab67616d0000b273e3f1ba3de4659708c25d0f39
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Ode to the Mets</button></h3>
+                            <p><span class="visually-hidden">by </span>The Strokes</p>
+                        </div>
+                    </li>
+                    <li data-id="the-place-where-he-inserted-the-blade">
+                        <img src="images/music/the-place-where-he-inserted-the-blade.webp" alt="">
+                        <!--
+  Music page, Wonder Again stage: The Place Where He Inserted the Blade
+  Cover art for "Ants From Up There" by Black Country, New Road (2022), © Ninja Tune
+  Image source: Genius
+  https://images.genius.com/d594433ea7ada9ae78946cd06f51edab.1000x1000x1.png
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">The Place Where He Inserted the Blade</button></h3>
+                            <p><span class="visually-hidden">by </span>Black Country, New Road</p>
+                        </div>
+                    </li>
+                    <li data-id="sun-bleached-flies">
+                        <img src="images/music/sun-bleached-flies.webp" alt="">
+                        <!--
+  Music page, Wonder Again stage: Sun Bleached Flies
+  Cover art for "Preacher's Daughter" by Ethel Cain (2022), © Daughters of Cain Records
+  Image source: Genius
+  https://images.genius.com/56c0f82363a14589a7fc3dd55f1ff59d.1000x1000x1.png
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Sun Bleached Flies</button></h3>
+                            <p><span class="visually-hidden">by </span>Ethel Cain</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Recommend me: visitors suggest media to Tatya -->
+        <section class="recommend" aria-labelledby="recommend-title">
+            <div class="recommend-header">
+                <h2 id="recommend-title">Recommend me something</h2>
+                <p class="recommend-intro">Got a film, game, or song you think I'd love? Tell me.</p>
+            </div>
+
+            <form class="recommend-form" action="https://formspree.io/f/moewvzba" method="POST">
+
+                <fieldset>
+                    <legend>What is it? <span class="required-text">(required)</span></legend>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="type-screen" name="category" value="Screen" class="visually-hidden"
+                                required>
+                            <label for="type-screen">Screen</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="type-game" name="category" value="Game" class="visually-hidden">
+                            <label for="type-game">Game</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="type-music" name="category" value="Music" class="visually-hidden"
+                                checked>
+                            <label for="type-music">Music</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="form-field">
+                    <label for="rec-title">Title <span class="required-text">(required)</span></label>
+                    <input type="text" id="rec-title" name="title" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="rec-why">How does it shape your understanding of life?</label>
+                    <textarea id="rec-why" name="why" rows="4"></textarea>
+                </div>
+
+                <div class="form-field">
+                    <label for="rec-identity">Your name and how you know me?</label>
+                    <input type="text" id="rec-identity" name="identity">
+                </div>
+
+                <!-- Honeypot: hidden from people, bots fill it in, Formspree ignores those -->
+                <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off"
+                    aria-hidden="true">
+
+                <button type="submit" class="btn btn-secondary">Send recommendation</button>
+
+                <!-- Empty by default; JS writes an error message here if sending fails -->
+                <p class="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <dialog class="media-dialog" aria-labelledby="dialog-title">
+            <p class="dialog-stage"></p>
+            <h2 id="dialog-title"></h2>
+
+            <dl class="dialog-details">
+                <div>
+                    <dt>Artist</dt>
+                    <dd class="dialog-by"></dd>
+                </div>
+                <div>
+                    <dt>My rating</dt>
+                    <dd class="dialog-rating"></dd>
+                </div>
+                <div>
+                    <dt>Released</dt>
+                    <dd class="dialog-year"></dd>
+                </div>
+                <div>
+                    <dt>First heard</dt>
+                    <dd class="dialog-watched"></dd>
+                </div>
+                <div>
+                    <dt>Why it shaped me</dt>
+                    <dd class="dialog-note"></dd>
+                </div>
+            </dl>
+
+            <div class="dialog-actions">
+                <a class="dialog-link btn btn-secondary" href="#" target="_blank" rel="noopener"><span
+                        aria-hidden="true">↗</span> Spotify<span class="visually-hidden"> (opens in a new
+                        tab)</span></a>
+                <button class="dialog-close btn btn-primary" autofocus>Close</button>
+            </div>
+        </dialog>
+
+        <dialog class="thanks-dialog" aria-labelledby="thanks-title">
+            <h2 id="thanks-title">Awesome!</h2>
+            <p>I'll check it out soon and let you know what I think about it (if you are not anon).</p>
+            <button class="thanks-close btn btn-primary" autofocus>Close</button>
+        </dialog>
+    </main>
+
+
+    <footer>
+        <div class="footer-links">
+            <ul>
+                <li><a href="screens.html">Screens</a></li>
+                <li><a href="play.html">Games</a></li>
+                <li><a href="music.html">Music</a></li>
+            </ul>
+            <ul>
+                <li><a href="https://tatya.framer.website/">Professional Portfolio</a></li>
+            </ul>
+            <ul>
+                <li><a href="https://linkedin.com/in/tatyak/">LinkedIn</a></li>
+                <li><a href="https://github.com/tatyakoesandriani">Github</a></li>
+                <li><a href="https://medium.com/@tatyakoesandriani">Medium</a></li>
+            </ul>
+            <ul>
+                <li><a href="mailto:tatyakoesandriani@gmail.com">Email me!</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy;2026 Tatya Koesandriani</p>
+            <p>Made for SI 539 Final Project Submission, University of Michigan's School of Information</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

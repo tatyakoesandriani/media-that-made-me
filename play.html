@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <title>Play | Media That Made Me</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+        rel="stylesheet">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="skip" href="#main">Skip to Main Content</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="screens.html">Screens</a></li>
+                <li><a href="play.html" aria-current="page">Games</a></li>
+                <li><a href="music.html">Music</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main id="main" data-source="data/games.json">
+        <section class="hero" aria-labelledby="page-title">
+            <h1 id="page-title">Games</h1>
+            <p class="subtitle">Games that shaped me throughout my life.</p>
+            <div class="blob-cont" aria-hidden="true">
+                <div class="blob blob-1 blob-blue"></div>
+                <div class="blob blob-2 blob-blue-dark"></div>
+                <div class="blob blob-3 blob-blue-light"></div>
+            </div>
+        </section>
+
+        <!-- ===== Stage 1: Wonder ===== -->
+        <section class="stage" aria-label="Wonder: childhood, 1999 to 2013">
+            <div class="stage-header">
+                <h2>Wonder</h2>
+                <p>Childhood<br>1999–2013</p>
+            </div>
+
+            <div>
+                <ul class="media-grid">
+                    <li data-id="gta-san-andreas">
+                        <img src="images/play/gta-san-andreas.webp" alt="">
+                        <!--
+  Play page, Wonder stage: GTA: San Andreas
+  Cover art for "Grand Theft Auto: San Andreas" (2004), © Rockstar Games
+  Image source: IGN
+  https://www.ign.com/games/grand-theft-auto-san-andreas
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+
+                        <div class="media-info">
+                            <h3><button class="open-dialog">GTA: San Andreas</button></h3>
+                            <p>2004</p>
+                        </div>
+                    </li>
+                    <li data-id="guitar-hero">
+                        <img src="images/play/guitar-hero.webp" alt="">
+                        <!--
+  Play page, Wonder stage: Guitar Hero
+  Cover art for "Guitar Hero" (2005), © RedOctane / Activision
+  Image source: IMDb
+  https://www.imdb.com/title/tt0498678/
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Guitar Hero</button></h3>
+                            <p>2005</p>
+                        </div>
+                    </li>
+                    <li data-id="cooking-mama">
+                        <img src="images/play/cooking-mama.webp" alt="">
+                        <!--
+  Play page, Wonder stage: Cooking Mama
+  Cover art for "Cooking Mama" (Nintendo DS, 2006), © Office Create / Majesco Entertainment
+  Image source: Amazon product page
+  https://www.amazon.com/Cooking-Mama-Nintendo-DS/dp/B000FUWCRY
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Cooking Mama</button></h3>
+                            <p>2006</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== Stage 2: Wander ===== -->
+        <section class="stage" aria-label="Wander: teenage years, 2014 to 2020">
+            <div class="stage-header">
+                <h2>Wander</h2>
+                <p>Teenage years<br>2014–2020</p>
+            </div>
+
+            <div>
+                <ul class="media-grid">
+                    <li data-id="harvest-moon-more-friends-of-mineral-town">
+                        <img src="images/play/harvest-moon-more-friends-of-mineral-town.webp" alt="">
+                        <!--
+  Play page, Wander stage: Harvest Moon: More Friends of Mineral Town
+  Cover art for "Harvest Moon: More Friends of Mineral Town" (2005), © Marvelous Interactive / Natsume
+  Image source: IGN
+  https://www.ign.com/games/harvest-moon-more-friends-of-mineral-town
+  https://assets-prd.ignimgs.com/2023/02/28/harvestmoonmore-1677626580646.jpg
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Harvest Moon: More Friends of Mineral Town</button></h3>
+                            <p>2003</p>
+                        </div>
+                    </li>
+                    <li data-id="the-sims-3">
+                        <img src="images/play/the-sims-3.webp" alt="">
+                        <!--
+  Play page, Wander stage: The Sims 3
+  Cover art for "The Sims 3" (2009), © Electronic Arts
+  Image source: IGN Wiki
+  https://oyster.ignimgs.com/mediawiki/apis.ign.com/the-sims-3/6/6f/Sims3cover.jpg
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">The Sims 3</button></h3>
+                            <p>2009</p>
+                        </div>
+                    </li>
+                    <li data-id="life-is-strange">
+                        <img src="images/play/life-is-strange.webp" alt="">
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Life is Strange</button></h3>
+                            <p>2015</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== Stage 3: Wonder Again ===== -->
+        <section class="stage" aria-label="Wonder Again: adulthood, 2020 to now">
+            <div class="stage-header">
+                <h2>Wonder Again</h2>
+                <p>Adulthood<br>2020–now</p>
+            </div>
+
+            <div>
+                <ul class="media-grid">
+                    <li data-id="stardew-valley">
+                        <img src="images/play/stardew-valley.webp" alt="">
+                        <!--
+  Play page, Wonder Again stage: Stardew Valley
+  Cover art for "Stardew Valley" (2016), © ConcernedApe
+  Image source: IGN
+  https://www.ign.com/games/stardew-valley
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Stardew Valley</button></h3>
+                            <p>2016</p>
+                        </div>
+                    </li>
+                    <li data-id="spiritfarer">
+                        <img src="images/play/spiritfarer.webp" alt="">
+                        <!--
+  Play page, Wonder Again stage: Spiritfarer
+  Cover art for "Spiritfarer" (2020), © Thunder Lotus Games
+  Image source: Nintendo eShop
+  https://www.nintendo.com/us/store/products/spiritfarer-switch/
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">Spiritfarer</button></h3>
+                            <p>2020</p>
+                        </div>
+                    </li>
+                    <li data-id="it-takes-two">
+                        <img src="images/play/it-takes-two.webp" alt="">
+                        <!--
+  Play page, Wonder Again stage: It Takes Two
+  Key art for "It Takes Two" (2021), © Hazelight Studios / Electronic Arts
+  Image source: Nintendo eShop
+  https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70070000014924/e7200824041808289d4a65589ed368f7e08dc2e538a5fd7ee9f8d39e58015c24
+  Used for educational, non-commercial purposes (UMSI SI 539 final project).
+-->
+                        <div class="media-info">
+                            <h3><button class="open-dialog">It Takes Two</button></h3>
+                            <p>2021</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Recommend me: visitors suggest media to Tatya -->
+        <section class="recommend" aria-labelledby="recommend-title">
+            <div class="recommend-header">
+                <h2 id="recommend-title">Recommend me something</h2>
+                <p class="recommend-intro">Got a film, game, or song you think I'd love? Tell me.</p>
+            </div>
+
+            <form class="recommend-form" action="https://formspree.io/f/moewvzba" method="POST">
+
+                <fieldset>
+                    <legend>What is it? <span class="required-text">(required)</span></legend>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="type-screen" name="category" value="Screen" class="visually-hidden"
+                                required>
+                            <label for="type-screen">Screen</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="type-game" name="category" value="Game" class="visually-hidden"
+                                checked>
+                            <label for="type-game">Game</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="type-music" name="category" value="Music" class="visually-hidden">
+                            <label for="type-music">Music</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="form-field">
+                    <label for="rec-title">Title <span class="required-text">(required)</span></label>
+                    <input type="text" id="rec-title" name="title" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="rec-why">How does it shape your understanding of life?</label>
+                    <textarea id="rec-why" name="why" rows="4"></textarea>
+                </div>
+
+                <div class="form-field">
+                    <label for="rec-identity">Your name and how you know me?</label>
+                    <input type="text" id="rec-identity" name="identity">
+                </div>
+
+                <!-- Honeypot: hidden from people, bots fill it in, Formspree ignores those -->
+                <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off"
+                    aria-hidden="true">
+
+                <button type="submit" class="btn btn-secondary">Send recommendation</button>
+
+                <!-- Empty by default; JS writes an error message here if sending fails -->
+                <p class="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <dialog class="media-dialog" aria-labelledby="dialog-title">
+            <p class="dialog-stage"></p>
+            <h2 id="dialog-title"></h2>
+
+            <dl class="dialog-details">
+                <div>
+                    <dt>Developed by</dt>
+                    <dd class="dialog-by"></dd>
+                </div>
+                <div>
+                    <dt>My rating</dt>
+                    <dd class="dialog-rating"></dd>
+                </div>
+                <div>
+                    <dt>Released</dt>
+                    <dd class="dialog-year"></dd>
+                </div>
+                <div>
+                    <dt>Played</dt>
+                    <dd class="dialog-watched"></dd>
+                </div>
+                <div>
+                    <dt>Why it shaped me</dt>
+                    <dd class="dialog-note"></dd>
+                </div>
+            </dl>
+
+            <div class="dialog-actions">
+                <a class="dialog-link btn btn-secondary" href="#" target="_blank" rel="noopener"><span
+                        aria-hidden="true">↗</span> IGN<span class="visually-hidden"> (opens in a new tab)</span></a>
+                <button class="dialog-close btn btn-primary" autofocus>Close</button>
+            </div>
+        </dialog>
+    </main>
+
+
+    <footer>
+        <div class="footer-links">
+            <ul>
+                <li><a href="screens.html">Screens</a></li>
+                <li><a href="play.html">Games</a></li>
+                <li><a href="music.html">Music</a></li>
+            </ul>
+            <ul>
+                <li><a href="https://tatya.framer.website/">Professional Portfolio</a></li>
+            </ul>
+            <ul>
+                <li><a href="https://linkedin.com/in/tatyak/">LinkedIn</a></li>
+                <li><a href="https://github.com/tatyakoesandriani">Github</a></li>
+                <li><a href="https://medium.com/@tatyakoesandriani">Medium</a></li>
+            </ul>
+            <ul>
+                <li><a href="mailto:tatyakoesandriani@gmail.com">Email me!</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy;2026 Tatya Koesandriani</p>
+            <p>Made for SI 539 Final Project Submission, University of Michigan's School of Information</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

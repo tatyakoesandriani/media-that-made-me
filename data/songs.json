@@ -1,0 +1,92 @@
+{
+    "hey-jude": {
+        "title": "Hey Jude",
+        "stage": "Wonder",
+        "by": "The Beatles",
+        "year": "1968",
+        "watched": "2005",
+        "rating": "10/10",
+        "note": "My father likes to play it.",
+        "link": ""
+    },
+    "welcome-to-the-black-parade": {
+        "title": "Welcome to the Black Parade",
+        "stage": "Wonder",
+        "by": "My Chemical Romance",
+        "year": "2006",
+        "watched": "2010",
+        "rating": "9/10",
+        "note": "My emo era started here.",
+        "link": ""
+    },
+    "musnah": {
+        "title": "Musnah",
+        "stage": "Wonder",
+        "by": "Andra and the Backbone",
+        "year": "2007",
+        "watched": "2011",
+        "rating": "10/10",
+        "note": "A song I played with my band.",
+        "link": ""
+    },
+    "replay": {
+        "title": "Replay",
+        "stage": "Wander",
+        "by": "SHINee",
+        "year": "2008",
+        "watched": "2014",
+        "rating": "8/10",
+        "note": "Placeholder note: replace with why this mattered to me.",
+        "link": ""
+    },
+    "settle-down": {
+        "title": "Settle Down",
+        "stage": "Wander",
+        "by": "The 1975",
+        "year": "2013",
+        "watched": "2016",
+        "rating": "9/10",
+        "note": "Placeholder note: replace with why this mattered to me.",
+        "link": ""
+    },
+    "gaze": {
+        "title": "Gaze",
+        "stage": "Wander",
+        "by": "Adhitia Sofyan",
+        "year": "",
+        "watched": "2018",
+        "rating": "9/10",
+        "note": "Placeholder note: replace with why this mattered to me.",
+        "link": ""
+    },
+    "ode-to-the-mets": {
+        "title": "Ode to the Mets",
+        "stage": "Wonder Again",
+        "by": "The Strokes",
+        "year": "2020",
+        "watched": "2021",
+        "rating": "9/10",
+        "note": "Placeholder note: replace with why this mattered to me.",
+        "link": ""
+    },
+    "the-place-where-he-inserted-the-blade": {
+        "title": "The Place Where He Inserted the Blade",
+        "stage": "Wonder Again",
+        "by": "Black Country, New Road",
+        "year": "2022",
+        "watched": "2023",
+        "rating": "10/10",
+        "note": "Placeholder note: replace with why this mattered to me.",
+        "link": ""
+    },
+    "sun-bleached-flies": {
+        "title": "Sun Bleached Flies",
+        "stage": "Wonder Again",
+        "by": "Ethel Cain",
+        "year": "2022",
+        "watched": "2024",
+        "rating": "10/10",
+        "note": "Placeholder note: replace with why this mattered to me.",
+        "link": ""
+    }
+}

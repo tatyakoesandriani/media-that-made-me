@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
+  <title>Medias That Shaped Me | Tatya Koesandriani</title>
+  <link rel="stylesheet" href="css/html5reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <a class="skip" href="#main">Skip to Main Content</a>
+    <nav>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="screens.html">Screens</a></li>
+        <li><a href="play.html">Games</a></li>
+        <li><a href="music.html">Music</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Three category cards: Screen, Game, Music -->
+    <section class="hero" aria-label="Hero section">
+      <h1>Media That Made Me</h1>
+      <p class="subtitle">Screens, games, and music that shape my life.</p>
+      <!-- Grainy blob background adapted from "Grainy Gradient, Gaussian Blur" by Juxtopposed: https://codepen.io/Juxtopposed/pen/BaqLEQY -->
+      <div class="blob-cont" aria-hidden="true">
+        <div class="blob blob-1 blob-magenta"></div>
+        <div class="blob blob-2 blob-blue"></div>
+        <div class="blob blob-3 blob-red"></div>
+      </div>
+    </section>
+
+    <section class="categories" aria-label="Media categories">
+      <h2>Types of Media</h2>
+      <div class="cards">
+        <a class="card" href="screens.html">
+          <div class="card-img"><img src="images/egor-komarov-dHnwPyD9QbA-unsplash.webp" alt=""></div>
+          <!--
+  Home page, Screen card
+  Photo "Abstract colorful digital static noise on black screen" by Egor Komarov (https://unsplash.com/@egorkomarov)
+  Image source: Unsplash
+  https://unsplash.com/photos/abstract-colorful-digital-static-noise-on-black-screen-dHnwPyD9QbA
+  License: Unsplash License (https://unsplash.com/license)
+-->
+          <div class="card-bottom">
+            <h3>Screen</h3>
+            <span class="btn btn-secondary btn-small">See now <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a class="card" href="play.html">
+          <div class="card-img"><img src="images/georgi-kalaydzhiev-ADLkT2JF57c-unsplash.webp" alt=""></div>
+          <!--
+  Home page, Games card
+  Photo "Retro TV and vintage game console with patterned wallpaper" by Georgi Kalaydzhiev (https://unsplash.com/@jorok)
+  Image source: Unsplash
+  https://unsplash.com/photos/retro-tv-and-vintage-game-console-with-patterned-wallpaper-ADLkT2JF57c
+  License: Unsplash License (https://unsplash.com/license)
+-->
+          <div class="card-bottom">
+            <h3>Games</h3>
+            <span class="btn btn-secondary btn-small">See now <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a class="card" href="music.html">
+          <div class="card-img"><img src="images/clem-onojeghuo-pTeZKi29EYE-unsplash.webp" alt=""></div>
+          <!--
+  Home page, Music card
+  Photo "Person holding vinyl records" by Clem Onojeghuo (https://unsplash.com/@clemono)
+  Image source: Unsplash
+  https://unsplash.com/photos/person-holding-vinyl-records-pTeZKi29EYE
+  License: Unsplash License (https://unsplash.com/license)
+-->
+          <div class="card-bottom">
+            <h3>Music</h3>
+            <span class="btn btn-secondary btn-small">See now <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Recommend me: visitors suggest media to Tatya -->
+    <section class="recommend" aria-labelledby="recommend-title">
+      <div class="recommend-header">
+        <h2 id="recommend-title">Recommend me something</h2>
+        <p class="recommend-intro">Got a film, game, or song you think I'd love? Tell me.</p>
+      </div>
+
+      <form class="recommend-form" action="https://formspree.io/f/moewvzba" method="POST">
+
+        <fieldset>
+          <legend>What is it? <span class="required-text">(required)</span></legend>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="type-screen" name="category" value="Screen" class="visually-hidden" required>
+              <label for="type-screen">Screen</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="type-game" name="category" value="Game" class="visually-hidden">
+              <label for="type-game">Game</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="type-music" name="category" value="Music" class="visually-hidden">
+              <label for="type-music">Music</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-field">
+          <label for="rec-title">Title <span class="required-text">(required)</span></label>
+          <input type="text" id="rec-title" name="title" required>
+        </div>
+
+        <div class="form-field">
+          <label for="rec-why">How does it shape your understanding of life?</label>
+          <textarea id="rec-why" name="why" rows="4"></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="rec-identity">Your name and how you know me?</label>
+          <input type="text" id="rec-identity" name="identity" >
+        </div>
+
+        <!-- Honeypot: hidden from people, bots fill it in, Formspree ignores those -->
+        <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <button type="submit" class="btn btn-secondary">Send recommendation</button>
+
+        <!-- Empty by default; JS writes an error message here if sending fails -->
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- White "about" section -->
+    <section class="about">
+      <h2>Why this site exists?</h2>
+      <div class="about-text">
+        <div>
+          <p>Hi, I'm Tatya, but my friends call me Tia. After more than five years as a product designer, I've
+            learned a lot about making things usable and (since we live in a capitalist world) about hitting KPIs.
+            Yeah, the boring stuff that puts food on the table.</p>
+          <br>
+          <p>Long before Figma and KPIs, I was the kid making the school magazine, tampering with Tumblr themes,
+            making fan-edits of my favorite band, and doing crafty things that took me too long to even create a
+            finished product. I loved taking messy, complicated things and turning them into something fun and
+            beautiful for people to enjoy.</p>
+        </div>
+        <div>
+          <p>Looking back, I think that came from everything I was consuming.. the songs I played on repeat, the
+            books I stayed up too late reading, and the films that teaches me human connection. They taught me how
+            stories make people feel something, and that's still what I care about most in design.</p>
+          <br>
+          <p>So this is that tender side of me that I really enjoy and would like people to appreciate it more: the
+            music, books and films that shaped who I am.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <ul>
+        <li><a href="screens.html">Screens</a></li>
+        <li><a href="play.html">Games</a></li>
+        <li><a href="music.html">Music</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://tatya.framer.website/">Professional Portfolio</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://linkedin.com/in/tatyak/">LinkedIn</a></li>
+        <li><a href="https://github.com/tatyakoesandriani">Github</a></li>
+        <li><a href="https://medium.com/@tatyakoesandriani">Medium</a></li>
+      </ul>
+      <ul>
+        <li><a href="mailto:tatyakoesandriani@gmail.com">Email me!</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy;2026 Tatya Koesandriani</p>
+      <p>Made for SI 539 Final Project Submission, University of Michigan's School of Information</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
