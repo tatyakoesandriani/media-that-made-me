@@ -240,10 +240,6 @@
                     <input type="text" id="rec-identity" name="identity">
                 </div>
 
-                <!-- Honeypot: hidden from people, bots fill it in, Formspree ignores those -->
-                <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off"
-                    aria-hidden="true">
-
                 <button type="submit" class="btn btn-secondary">Send recommendation</button>
 
                 <!-- Empty by default; JS writes an error message here if sending fails -->
@@ -256,7 +252,7 @@
 
 
             <p class="dialog-stage"></p>
-            <h2 id="dialog-title"></h2>
+             <h2 id="dialog-title">Details</h2>
 
             <dl class="dialog-details">
                 <div>
