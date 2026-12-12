@@ -348,13 +348,23 @@ header {
 
 /* Drawer slide-in */
 @keyframes slide-up {
-    from { transform: translateY(100%); }
-    to   { transform: translateY(0); }
+    from {
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
 }
 
 @keyframes slide-in {
-    from { transform: translateX(100%); }
-    to   { transform: translateX(0); }
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
 }
 
 .media-dialog[open] {
@@ -383,7 +393,7 @@ header {
     padding: 0;
     margin: -1px;
     overflow: hidden;
-    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
     white-space: nowrap;
     border: 0;
 }
@@ -609,6 +619,7 @@ nav ul {
 nav ul li {
     flex: 1;
 }
+
 nav ul li a {
     display: block;
     color: white;
@@ -623,8 +634,8 @@ nav ul li a:hover {
 }
 
 nav a[aria-current="page"] {
-background: #ffffff;
-color:#0E0E0D;
+    background: #ffffff;
+    color: #0E0E0D;
 }
 
 h1 {
